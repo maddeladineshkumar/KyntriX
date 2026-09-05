@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { useRobotStore } from './state/robotStore';
 import { Viewport3D } from './features/viewport/Viewport3D';
 import { JointControlPanel } from './features/control/JointControlPanel';
@@ -676,6 +677,9 @@ export function App() {
 
       {/* 4. Model Setup Wizard Modal (opens on launch or when switching model) */}
       <RobotCatalogModal isOpen={catalogOpen} onClose={() => setCatalogOpen(false)} />
+      
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
