@@ -96,7 +96,7 @@ Industrial CAD STL models are exported from authoritative vendor specifications 
 | 7 | `EpsonC3A60CT` | Epson | 6 | 6R Compact Assembly | 0.001 | 0.220 m | ~0.600 m | Verified |
 | 8 | `FanucM10iA` | Fanuc | 6 | 6R Hollow Wrist | 0.001 | 0.450 m | ~1.420 m | Verified |
 | 9 | `FanucM410iB` | Fanuc | 5 | 5R Palletizer | 0.001 | 1.596 m | ~2.850 m | Verified |
-| 10 | `FanucR1000i` | Fanuc | 6 | 6R Spot Welding | 0.001 | 0.665 m | ~2.100 m | Verified |
+| 10 | `FanucR1000i` | Fanuc | 6 | 6R Spot Welding | 1.0 (m) | 0.665 m | ~2.100 m | Verified |
 | 11 | `FanucR2000i` | Fanuc | 6 | 6R Heavy Industrial | 0.001 | 0.670 m | ~2.650 m | Verified |
 | 12 | `FanucS430` | Fanuc | 6 | 6R High Payload | 0.001 | 0.750 m | ~2.480 m | Verified |
 | 13 | `KukaKR210Ultra` | KUKA | 6 | 6R Heavy Foundry | 0.001 | 0.750 m | ~2.700 m | Verified |
@@ -105,7 +105,7 @@ Industrial CAD STL models are exported from authoritative vendor specifications 
 | 16 | `KukaKR5_IND` | KUKA | 6 | 6R General Purpose | 0.001 | 0.400 m | ~1.410 m | Verified |
 | 17 | `KukaKR62` | KUKA | 6 | 6R High Payload | 0.001 | 0.675 m | ~2.050 m | Verified |
 | 18 | `MTAB_ARISTO` | MTAB | 6 | 6R Education / Lab | 0.001 | 0.280 m | ~0.720 m | Verified |
-| 19 | `MTAB_Mini` | MTAB | 5 | 5R Benchtop Arm | 0.001 | 0.220 m | ~0.450 m | Verified |
+| 19 | `MTAB_Mini` | MTAB | 5 | 5R Benchtop Arm | 1.0 (m) | 0.220 m | ~0.450 m | Verified |
 | 20 | `Puma560` | Unimation | 6 | 6R Benchmark Robot | 0.001 | 0.660 m | ~0.878 m | Verified |
 | 21 | `SmallArm` | Generic | 5 | 5R Articulated | 0.001 | 0.180 m | ~0.380 m | Verified |
 | 22 | `Stanford` | Stanford | 6 | 5R1P Spherical Arm | 0.001 | 0.412 m | Variable ($d_3$) | Verified |
