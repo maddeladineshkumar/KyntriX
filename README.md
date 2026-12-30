@@ -157,8 +157,8 @@ flowchart TD
 Use Node.js 22.12 or newer on a supported LTS line, npm and a WebGL 2 browser. The core simulator runs without Supabase credentials.
 
 ```bash
-git clone https://github.com/maddeladineshkumar/Robo.git
-cd Robo
+git clone https://github.com/maddeladineshkumar/KyntriX.git
+cd KyntriX
 npm ci
 npm run dev
 ```
